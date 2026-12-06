@@ -76,11 +76,16 @@ The supplied data contains **307,511 current applicants** and **1,670,214 histor
 │   ├── faculty_note.md
 │   └── demo_script.md
 ├── notebooks/
-│   └── consumer_lending_risk_analysis.ipynb
+│   └── consumer_lending_risk_analysis.ipynb  # executed, with saved outputs
 ├── outputs/
 │   ├── data_quality_summary.json
 │   ├── hypothesis_test_results.csv / .json
+│   ├── notebook_execution_summary.json
 │   └── compact analytical summaries
+├── reports/
+│   ├── Consumer_Lending_Risk_Insights_Report.pdf / .docx
+│   ├── Consumer_Lending_Risk_Insights_Presentation.pdf / .pptx
+│   └── Faculty_Note_Consumer_Lending_Risk_Insights.pdf
 ├── src/data_cleaning.py
 ├── tests/test_data_cleaning.py
 ├── data_cleaning.py
@@ -89,7 +94,11 @@ The supplied data contains **307,511 current applicants** and **1,670,214 histor
 └── README.md
 ```
 
-Raw CSVs, row-level engineered outputs, report PDFs/DOCX, presentation files, charts and the demo MP4 are kept in the linked Drive bundles rather than Git history.
+The source report, faculty note and presentation are committed in `reports/` as downloadable PDF/PDF and editable Office documents. The demo MP4, original source CSVs and large row-level feature exports are kept in the linked Drive bundles to avoid bloating Git history.
+
+## Notebook execution verification
+
+The committed notebook was executed from top to bottom against the full supplied datasets. All **14 of 14 code cells** have execution counts, **36 cell outputs** are saved in the notebook, and **zero error outputs** remain. A machine-readable verification summary is in `outputs/notebook_execution_summary.json`.
 
 ## Run locally
 
