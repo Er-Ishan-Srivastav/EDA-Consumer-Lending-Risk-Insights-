@@ -1,0 +1,11 @@
+{
+  "applicants": 307511,
+  "previous_applications": 1670214,
+  "target_counts": {
+    "0": 282686,
+    "1": 24825
+  },
+  "observed_payment_difficulty_rate": 0.08072881945686496,
+  "employment_sentinel_count": 55374,
+  "employment_sentinel_pct": 18.00716071945394
+}

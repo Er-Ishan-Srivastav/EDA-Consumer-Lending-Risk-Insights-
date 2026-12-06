@@ -1,0 +1,13 @@
+# Raw source data and large generated tables are kept outside Git.
+data/raw/*.csv
+outputs/applicant_eda_features.csv
+outputs/applicant_previous_loan_features.csv
+outputs/previous_loan_customer_summary.csv
+outputs/figures/*.png
+!outputs/figures/.gitkeep
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+*.py[cod]
+.DS_Store

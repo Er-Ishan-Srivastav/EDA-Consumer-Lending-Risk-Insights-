@@ -1,0 +1,108 @@
+{
+  "applicant_rows": 307511,
+  "applicant_columns": 122,
+  "previous_loan_rows": 1670214,
+  "previous_loan_columns": 37,
+  "metadata_rows": 160,
+  "target_counts": {
+    "0": 282686,
+    "1": 24825
+  },
+  "observed_payment_difficulty_rate": 0.08072881945686496,
+  "duplicate_applicant_ids": 0,
+  "duplicate_previous_loan_ids": 0,
+  "employment_sentinel_rows": 55374,
+  "employment_sentinel_share": 0.18007160719453938,
+  "top_applicant_missingness": {
+    "COMMONAREA_AVG": 0.6987229725115525,
+    "COMMONAREA_MODE": 0.6987229725115525,
+    "COMMONAREA_MEDI": 0.6987229725115525,
+    "NONLIVINGAPARTMENTS_MEDI": 0.6943296337366793,
+    "NONLIVINGAPARTMENTS_MODE": 0.6943296337366793,
+    "NONLIVINGAPARTMENTS_AVG": 0.6943296337366793,
+    "FONDKAPREMONT_MODE": 0.6838617155158677,
+    "LIVINGAPARTMENTS_AVG": 0.6835495315614726,
+    "LIVINGAPARTMENTS_MEDI": 0.6835495315614726,
+    "LIVINGAPARTMENTS_MODE": 0.6835495315614726,
+    "FLOORSMIN_MODE": 0.6784862980511266,
+    "FLOORSMIN_AVG": 0.6784862980511266,
+    "FLOORSMIN_MEDI": 0.6784862980511266,
+    "YEARS_BUILD_AVG": 0.6649778381911542,
+    "YEARS_BUILD_MODE": 0.6649778381911542,
+    "YEARS_BUILD_MEDI": 0.6649778381911542,
+    "OWN_CAR_AGE": 0.6599081008484249,
+    "LANDAREA_MEDI": 0.5937673774271489,
+    "LANDAREA_AVG": 0.5937673774271489,
+    "LANDAREA_MODE": 0.5937673774271489
+  },
+  "top_previous_missingness": {
+    "RATE_INTEREST_PRIVILEGED": 0.9964369835242669,
+    "RATE_INTEREST_PRIMARY": 0.9964369835242669,
+    "AMT_DOWN_PAYMENT": 0.536364801157217,
+    "RATE_DOWN_PAYMENT": 0.536364801157217,
+    "NAME_TYPE_SUITE": 0.4911975351661524,
+    "DAYS_TERMINATION": 0.40298129461254667,
+    "DAYS_FIRST_DRAWING": 0.40298129461254667,
+    "DAYS_FIRST_DUE": 0.40298129461254667,
+    "DAYS_LAST_DUE_1ST_VERSION": 0.40298129461254667,
+    "DAYS_LAST_DUE": 0.40298129461254667,
+    "NFLAG_INSURED_ON_APPROVAL": 0.40298129461254667,
+    "AMT_GOODS_PRICE": 0.23081772754868538,
+    "AMT_ANNUITY": 0.22286665062081865,
+    "CNT_PAYMENT": 0.22286365699245725,
+    "PRODUCT_COMBINATION": 0.0002071590826085759,
+    "AMT_CREDIT": 5.987256722791211e-07,
+    "SK_ID_PREV": 0.0,
+    "AMT_APPLICATION": 0.0,
+    "NAME_CONTRACT_TYPE": 0.0,
+    "SK_ID_CURR": 0.0
+  },
+  "previous_status_counts": {
+    "Approved": 1036781,
+    "Canceled": 316319,
+    "Refused": 290678,
+    "Unused offer": 26436
+  },
+  "financial_outlier_profile": {
+    "AMT_INCOME_TOTAL": {
+      "min": 25650.0,
+      "median": 147150.0,
+      "p99": 472500.0,
+      "max": 117000000.0,
+      "records_above_p99": 3014,
+      "negative_records": 0
+    },
+    "AMT_CREDIT": {
+      "min": 45000.0,
+      "median": 513531.0,
+      "p99": 1854000.0,
+      "max": 4050000.0,
+      "records_above_p99": 3075,
+      "negative_records": 0
+    },
+    "AMT_ANNUITY": {
+      "min": 1615.5,
+      "median": 24903.0,
+      "p99": 70006.5,
+      "max": 258025.5,
+      "records_above_p99": 3070,
+      "negative_records": 0
+    },
+    "AMT_GOODS_PRICE": {
+      "min": 40500.0,
+      "median": 450000.0,
+      "p99": 1800000.0,
+      "max": 4050000.0,
+      "records_above_p99": 1431,
+      "negative_records": 0
+    }
+  },
+  "quality_checks": {
+    "applicant_ids_unique": true,
+    "previous_loan_ids_unique": true,
+    "target_is_binary": true,
+    "credit_amount_nonnegative": true,
+    "income_nonnegative": true
+  },
+  "outlier_treatment": "Extreme financial values are profiled, not deleted or winsorized; visual caps are display-only."
+}
