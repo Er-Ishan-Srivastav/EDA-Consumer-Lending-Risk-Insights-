@@ -9,9 +9,16 @@
 - **Demo video:** reports/Consumer_Lending_Risk_Insights_Demo.mp4 (included in the Drive/source bundle)
 - **Note for faculty:** reports/Faculty_Note_Consumer_Lending_Risk_Insights.pdf (included in the Drive/source bundle)
 
-## Reports
-- Consumer_Lending_Risk_Insights_Report.pdf / .docx
-- Consumer_Lending_Risk_Insights_Presentation.pdf / .pptx
+## Reports and presentation (committed in GitHub under `reports/`)
+- `reports/Consumer_Lending_Risk_Insights_Report.pdf` and `.docx`
+- `reports/Consumer_Lending_Risk_Insights_Presentation.pdf` and `.pptx`
+- `reports/Faculty_Note_Consumer_Lending_Risk_Insights.pdf`
+- Demo MP4 remains in the Drive/source bundle because of its larger size
+
+## Notebook execution
+- `notebooks/consumer_lending_risk_analysis.ipynb` is committed with saved outputs.
+- All 14 code cells were executed successfully; 36 outputs are saved; zero error cells.
+- Verification: `outputs/notebook_execution_summary.json`.
 
 ## Reproducibility
 Place the three original supplied CSV files under data/raw/ with their original filenames, install requirements.txt, then run:
