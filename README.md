@@ -8,6 +8,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)]()
 [![Analysis](https://img.shields.io/badge/Analysis-EDA%20%2B%20Statistics-0A7B66)]()
 [![Status](https://img.shields.io/badge/Project-Reproducible-6C63FF)]()
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Er-Ishan-Srivastav/EDA-Consumer-Lending-Risk-Insights-/blob/main/notebooks/consumer_lending_risk_analysis.ipynb)
 
 </div>
 
@@ -27,7 +28,7 @@ The supplied data contains **307,511 current applicants** and **1,670,214 histor
 
 ## Project deliverables
 
-**Source data, report files, presentation and demo video:** [Google Drive submission folder](https://drive.google.com/drive/u/1/folders/1FOZ0V9POh6hGGsIl_ylEZrVdVBjmgYM7). The Drive folder is shared as Anyone with the link → Viewer. The original data archive is about 571 MB when extracted, so raw CSVs and large row-level exports are kept outside Git history.
+**Reports, presentation, narrated demo, source data and full analytical exports:** [Google Drive submission folder](https://drive.google.com/drive/u/1/folders/1FOZ0V9POh6hGGsIl_ylEZrVdVBjmgYM7). The folder is shared as Anyone with the link → Viewer. The extracted raw data is approximately 571 MB, so raw CSVs and large row-level exports are kept outside Git history.
 
 | Deliverable | Location |
 |---|---|
@@ -39,12 +40,12 @@ The supplied data contains **307,511 current applicants** and **1,670,214 histor
 | Customer-level previous-loan aggregation (generated locally) | `outputs/previous_loan_customer_summary.csv` |
 | Joined customer feature table (generated locally) | `outputs/applicant_previous_loan_features.csv` |
 | Additional Colab / Drive setup | `docs/colab_and_data_setup.md` |
-| Charts | Included in the source package and analytical outputs bundle linked from the Drive folder |
+| Charts | Project source package and full analytical outputs bundle in Drive |
 | Business interpretation and policy | `docs/business_recommendations.md` |
 | Technical methodology | `docs/methodology.md` |
 | Full hypothesis-test register | `docs/hypothesis_testing_register.md` |
-| Faculty note | `docs/faculty_note.md` |
-| Demo recording guide | `docs/demo_script.md` |
+| Faculty note | Drive submission folder (PDF) + `docs/faculty_note.md` |
+| Demo video and guide | Drive submission folder (MP4) + `docs/demo_script.md` |
 
 ## Business questions addressed
 
@@ -67,11 +68,11 @@ The supplied data contains **307,511 current applicants** and **1,670,214 histor
 
 ```text
 .
-├── data/
-│   └── raw/                        # local-only: place supplied CSVs here (git-ignored)
 ├── docs/
 │   ├── business_recommendations.md
 │   ├── methodology.md
+│   ├── hypothesis_testing_register.md
+│   ├── colab_and_data_setup.md
 │   ├── faculty_note.md
 │   └── demo_script.md
 ├── notebooks/
@@ -79,17 +80,16 @@ The supplied data contains **307,511 current applicants** and **1,670,214 histor
 ├── outputs/
 │   ├── data_quality_summary.json
 │   ├── hypothesis_test_results.csv / .json
-│   └── compact category / segment summaries
-│   # Large row-level feature CSVs are generated locally and git-ignored
-├── src/
-│   └── data_cleaning.py
-├── tests/
-│   └── test_data_cleaning.py
+│   └── compact analytical summaries
+├── src/data_cleaning.py
+├── tests/test_data_cleaning.py
 ├── data_cleaning.py
-├── SUBMISSION_MANIFEST.md
 ├── requirements.txt
+├── SUBMISSION_MANIFEST.md
 └── README.md
 ```
+
+Raw CSVs, row-level engineered outputs, report PDFs/DOCX, presentation files, charts and the demo MP4 are kept in the linked Drive bundles rather than Git history.
 
 ## Run locally
 
