@@ -27,7 +27,7 @@ The supplied data contains **307,511 current applicants** and **1,670,214 histor
 
 ## Project deliverables
 
-**Source data and submission reports:** [Google Drive submission folder](https://drive.google.com/drive/u/1/folders/1FOZ0V9POh6hGGsIl_ylEZrVdVBjmgYM7). The original data archive is about 571 MB when extracted, so raw CSVs and large row-level exports are kept outside Git history.
+**Source data, report files, presentation and demo video:** [Google Drive submission folder](https://drive.google.com/drive/u/1/folders/1FOZ0V9POh6hGGsIl_ylEZrVdVBjmgYM7). The Drive folder is shared as Anyone with the link → Viewer. The original data archive is about 571 MB when extracted, so raw CSVs and large row-level exports are kept outside Git history.
 
 | Deliverable | Location |
 |---|---|
@@ -39,7 +39,7 @@ The supplied data contains **307,511 current applicants** and **1,670,214 histor
 | Customer-level previous-loan aggregation (generated locally) | `outputs/previous_loan_customer_summary.csv` |
 | Joined customer feature table (generated locally) | `outputs/applicant_previous_loan_features.csv` |
 | Additional Colab / Drive setup | `docs/colab_and_data_setup.md` |
-| Charts | `outputs/figures/` |
+| Charts | Included in the source package and analytical outputs bundle linked from the Drive folder |
 | Business interpretation and policy | `docs/business_recommendations.md` |
 | Technical methodology | `docs/methodology.md` |
 | Full hypothesis-test register | `docs/hypothesis_testing_register.md` |
@@ -77,7 +77,6 @@ The supplied data contains **307,511 current applicants** and **1,670,214 histor
 ├── notebooks/
 │   └── consumer_lending_risk_analysis.ipynb
 ├── outputs/
-│   ├── figures/                    # report-ready charts
 │   ├── data_quality_summary.json
 │   ├── hypothesis_test_results.csv / .json
 │   └── compact category / segment summaries
@@ -87,11 +86,7 @@ The supplied data contains **307,511 current applicants** and **1,670,214 histor
 ├── tests/
 │   └── test_data_cleaning.py
 ├── data_cleaning.py
-├── reports/
-│   ├── Consumer_Lending_Risk_Insights_Report.pdf
-│   ├── Consumer_Lending_Risk_Insights_Report.docx
-│   ├── Consumer_Lending_Risk_Insights_Presentation.pdf
-│   └── Consumer_Lending_Risk_Insights_Presentation.pptx
+├── SUBMISSION_MANIFEST.md
 ├── requirements.txt
 └── README.md
 ```
